@@ -27,6 +27,8 @@ line by line (streaming), so large logs are fine.
 Pair it with an LLM cost report: mask prompt bodies first, then share the
 usage log for cost analysis without leaking customer data.
 
+**[Get the PII Masking Audit Report on Gumroad ($25)](https://fwanyo.gumroad.com/l/jbjegm)**
+
 ---
 
 ## 한국어 안내
